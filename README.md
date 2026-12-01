@@ -89,8 +89,8 @@ ai-news-briefing/
 
 
 \## 📸 Sample Output
+<img width="1740" height="6964" alt="hudakhambe43-boop github io_ai-news-briefing_" src="https://github.com/user-attachments/assets/416e879b-ca86-4025-b6c2-2803e45b190d" />
 
-\*(Tip: Add a screenshot of your Claude briefing output here after uploading to GitHub!)\*
 
 
 
