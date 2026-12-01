@@ -12,7 +12,7 @@ HEADERS = {
 
 def get_trending_github():
     yesterday = (datetime.now(timezone.utc) - timedelta(hours=24)).strftime("%Y-%m-%d")
-    gh_url = "https://api." + "://github.com"
+    gh_url = "https://api.github" + ".com/search/repositories"
     gh_params = {
         "q": f"(AI OR LLM OR agent OR skill) created:>{yesterday}",
         "sort": "stars",
